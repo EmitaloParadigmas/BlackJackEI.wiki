@@ -1,6 +1,7 @@
 ## O paradigma multiagente
 
-O paradigma é bastante interessante. Todavia, exige uma mudança de pensamento que deve desacoplar da orientação a objetos, o que dificulta bastante a adaptação ao paradigma.
+O paradigma é bastante interessante. Todavia, exige uma mudança de pensamento nas diferenças da orientação a objetos, o que dificulta bastante a adaptação ao paradigma.
+Não houve tempo suficiente para o paradigma ser bem explorado, todavia com o desenvolvimento do jogo foi possível entender alguns elementos básicos de sistemas multiagentes, principalmente em relação à comunicação dos agentes. 
 
 ## A plataforma Jade
 
