@@ -1,4 +1,5 @@
-Jogo de cartas **Blackjack** desenvolvido em MultiAgentes na plataforma JADE.
+Jogo de cartas **Blackjack** adaptado.
+Jogo desenvolvido em MultiAgentes na plataforma JADE.
 
 **Agentes:**
 * Mesa (Cassino)
